@@ -52,3 +52,13 @@ Visit [LayerZero's documentation](https://docs.layerzero.network/v2) to learn mo
 :::warning BOB Testnet is not BOB Sepolia
 For historical reasons, the smart contracts in the link above point to our previous testnet, "BOB Testnet". While it has been replaced by our newer testnet, "BOB Sepolia", the LayerZero contracts remain live on BOB Testnet.
 :::
+
+## VIA Labs
+
+[VIA Labs](https://vialabs.tech/) is a cross-chain messaging protocol that connects EVM and non-EVM blockchains. A contract on BOB can use it to send data to, and receive data from, contracts on other chains. Each project deploys and owns its own contracts.
+
+See [VIA's docs](https://developer.vialabs.tech/docs/) to learn how to integrate the protocol.
+
+#### Supported Networks
+
+- [BOB Mainnet](https://developer.vialabs.tech/docs/general/supported-networks/)
